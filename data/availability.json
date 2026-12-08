@@ -6,30 +6,6 @@
   "countsForCampaign": false,
   "observations": [
     {
-      "at": "2026-11-18T07:31:11.859Z",
-      "ok": true,
-      "checks": [
-        {
-          "name": "health",
-          "status": 200,
-          "ok": true,
-          "milliseconds": 175
-        },
-        {
-          "name": "card",
-          "status": 200,
-          "ok": true,
-          "milliseconds": 156
-        },
-        {
-          "name": "invoke",
-          "status": 200,
-          "ok": true,
-          "milliseconds": 676
-        }
-      ]
-    },
-    {
       "at": "2026-11-18T17:16:39.912Z",
       "ok": true,
       "checks": [
@@ -1154,6 +1130,30 @@
           "status": 503,
           "ok": false,
           "milliseconds": 3307
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T05:03:39.289Z",
+      "ok": true,
+      "checks": [
+        {
+          "name": "health",
+          "status": 200,
+          "ok": true,
+          "milliseconds": 120
+        },
+        {
+          "name": "card",
+          "status": 200,
+          "ok": true,
+          "milliseconds": 91
+        },
+        {
+          "name": "invoke",
+          "status": 200,
+          "ok": true,
+          "milliseconds": 497
         }
       ]
     }
